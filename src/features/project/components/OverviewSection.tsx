@@ -7,17 +7,31 @@ import { Detail } from "./Detail";
  * The summary block at the top of a case study, in two columns.
  *
  * Flow:
- * 1. Takes the project's `overview` (problem, users, stack, links) and fills in missing parts with empty ones.
- * 2. If all four are empty, renders nothing.
+ * 1. Takes the project's `overview` (problem, solution, users, stack, links) and fills in missing parts with empty ones.
+ * 2. If all parts are empty, renders nothing.
  * 3. Left column: the stack as badges, the users as a list, and the links.
- * 4. Right column: the problem statement.
+ * 4. Right column: the problem and solution statements.
  */
 export function OverviewSection({ overview }: { overview?: Overview }) {
   // 1. Read the parts, using empty lists for anything missing.
-  const { problem, users = [], stack = [], links = [] } = overview ?? {};
+  const {
+    problem,
+    solution,
+    users = [],
+    stack = [],
+    links = [],
+  } = overview ?? {};
 
   // 2. Nothing to show.
-  if (!problem && !users.length && !stack.length && !links.length) return null;
+  if (
+    !problem &&
+    !solution &&
+    !users.length &&
+    !stack.length &&
+    !links.length
+  ) {
+    return null;
+  }
 
   return (
     <section
@@ -73,14 +87,20 @@ export function OverviewSection({ overview }: { overview?: Overview }) {
         </Detail>
       </dl>
 
-      {/* 4. Right column: the problem */}
-      {problem && (
-        <div className="min-w-0">
-          <p className="mb-2 text-[0.6875rem] leading-relaxed font-medium tracking-[0.08em] text-muted-foreground uppercase">
-            Problem
-          </p>
-          <p className="max-w-[68ch] text-base leading-7">{problem}</p>
-        </div>
+      {/* 4. Right column: the problem and solution */}
+      {(problem || solution) && (
+        <dl className="flex min-w-0 flex-col gap-7">
+          <Detail term="Problem">
+            {problem && (
+              <p className="max-w-[68ch] text-base leading-7">{problem}</p>
+            )}
+          </Detail>
+          <Detail term="Solution">
+            {solution && (
+              <p className="max-w-[68ch] text-base leading-7">{solution}</p>
+            )}
+          </Detail>
+        </dl>
       )}
     </section>
   );

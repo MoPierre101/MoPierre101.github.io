@@ -5,10 +5,12 @@ export const starchart: Project = {
   title: "StarChart",
   date: { start: "September 2026", end: "November 2026" },
   summary:
-    "A data pipeline (automated import process) that cleans the Grand Comics Database into a Postgres database for 13 publishers of US comics, with a read-only search API (lookup service) on top.",
+    "Turns a massive, messy public archive of comic books into a clean, searchable catalog of 13 major US publishers that apps and analysts can easily look through.",
   overview: {
     problem:
-      "The Grand Comics Database (GCD) is a community-built archive of comics from every publisher in the world. Its download is about 6.7 GB and isn't ready to use as it stands. It includes deleted entries and columns nobody needs. Some dates are incomplete, like 2000-06-00, which Postgres can't store. Text carries placeholder marks and invisible characters. Some credits point at people who aren't in the download. StarChart keeps 13 publishers, cleans their data with SQL, and loads it into a Postgres database that is ready to query. It has tables for series, issues, stories, creators and characters. A search API sits on top.",
+      "The Grand Comics Database is a volunteer-built archive covering comic books from around the world, but the raw download is huge and too messy to use right away. It is packed with deleted records, unneeded details, hidden characters in the text, incomplete dates (like a month and year with \"00\" for the day), and credits that point to missing creators or characters. Anyone who just wants reliable information on major US comics has to sort through gigabytes of clutter and broken records first.",
+    solution:
+      "StarChart automatically trims that archive down to 13 major publishers—shrinking the file to less than a tenth of its original size—and cleans up the remaining records step by step. It removes deleted and non-comic entries, drops broken links to missing people or characters, preserves partial dates without inventing fake days, and organizes everything cleanly into series, issues, stories, creators, and characters. On top of the cleaned catalog, a built-in search service lets apps and researchers look up issues, creators, and characters—even with partial names, pen names, or typos.",
     users: [
       "App developers who need a clean, narrow comics catalog to build on",
       "Analysts who want to query comics publishing history in SQL",

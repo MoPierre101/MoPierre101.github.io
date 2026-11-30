@@ -5,6 +5,7 @@ export interface Link {
 
 export interface Overview {
   problem?: string;
+  solution?: string;
   users?: string[];
   stack?: string[];
   links?: Link[];

@@ -9,6 +9,7 @@ export function hasContent({
 }: Project) {
   return Boolean(
     overview?.problem ||
+    overview?.solution ||
     overview?.users?.length ||
     overview?.stack?.length ||
     overview?.links?.length ||

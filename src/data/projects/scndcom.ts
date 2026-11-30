@@ -5,10 +5,12 @@ export const scndcom: Project = {
   title: "ScndCom",
   date: { start: "June 2026", end: "August 2026" },
   summary:
-    "Turn spoken or typed requests into formatted Google Docs, with an editable transcript that lets you check what was heard before creating a document.",
+    "Turns spoken or typed requests into neatly formatted Google Docs, letting users review and fix what was heard before anything is created.",
   overview: {
     problem:
-      "Some people would rather make notes by speaking than typing. ScndCom lets them speak a request, check and fix what the browser heard, and have it turned into a formatted Google Doc in their own Drive.",
+      "Many people find it faster and easier to capture ideas out loud than to type and format a document by hand. However, standard voice-to-text tools often mishear words—especially for speakers with accents or speech impediments—and send those mistakes straight into the final note with no chance to catch them first.",
+    solution:
+      "ScndCom listens to a spoken request (or accepts a typed one) and pauses to show the written words in an editable box first. Once the user fixes any misheard words and confirms, ScndCom figures out what kind of request it is, drafts a structured note complete with headings, bold text, and bullet points, and saves it directly as a finished Google Doc inside the user's own Google Drive.",
     users: [
       "People who want to make notes by voice",
       "People whose accent or speech impediment makes speech recognition unreliable, so they need to correct what was heard",

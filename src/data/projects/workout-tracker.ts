@@ -8,10 +8,12 @@ export const workoutTracker: Project = {
     end: "December 2024",
   },
   summary:
-    "JavaFX (desktop UI framework) fitness application with a dedicated exercise video library.",
+    "A desktop fitness app with a built-in exercise video library where gym goers can browse by difficulty and body area, search movements, and watch form demonstrations on loop.",
   overview: {
     problem:
-      "Gym goers needed a central place to find exercise demonstrations that could help them understand movements and work toward better workout form. The video library addressed this need through browsing, search, and playback within the fitness application.",
+      "Gym goers trying to learn a new workout movement or check their form often have to leave their fitness tracker, dig through outside video sites, and sit through long explanations just to see how an exercise is done. Beginners and experienced lifters alike need a quick, distraction-free way to find movements that match their skill level and target muscles without downloading heavy video files ahead of time.",
+    solution:
+      "Workout Tracker builds an on-demand exercise video library right into the desktop app. Users can either browse demonstrations organized by difficulty (Beginner, Intermediate, Advanced) and body area (Upper, Core, Lower) or search directly by exercise name. Videos stream instantly inside the app and loop automatically with simple pause and replay controls so users can study the movement at their own pace and jump right back to their results list.",
     users: [
       "Gym goers looking for visual exercise demonstrations",
       "Users browsing beginner, intermediate, or advanced exercises",

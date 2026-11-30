@@ -31,12 +31,13 @@ export function ProjectPage() {
 
   const {
     problem,
+    solution,
     users = [],
     stack = [],
     links = [],
   } = project.overview ?? {};
   const hasOverview = Boolean(
-    problem || users.length || stack.length || links.length,
+    problem || solution || users.length || stack.length || links.length,
   );
   const toc = [
     hasOverview && { id: "overview", label: "Overview" },

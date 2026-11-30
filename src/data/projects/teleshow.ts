@@ -5,10 +5,12 @@ export const teleshow: Project = {
   title: "TeleShow",
   date: { start: "February 2025", end: "May 2025" },
   summary:
-    "Discover movies and TV shows through personalized recommendations, find where to stream them, and keep watchlists, episode progress, and upcoming releases in one place.",
+    "Helps viewers find movies and TV shows they will enjoy, see which streaming services carry them, and keep watchlists, episode progress, and upcoming release dates in one place.",
   overview: {
     problem:
-      "People who finish a movie or show often want more like it, and want to know which of their streaming services carries it. Keeping track of what to watch and when new episodes arrive usually means juggling several sites and lists. TeleShow brings search, recommendations by streaming platform, watchlists, episode tracking and a release calendar into one place.",
+      "People who finish a movie or show often want to find something similar right away and check whether it is available on the streaming services they already pay for. Keeping track of what to watch next, which episode they left off on, and when new seasons or movies come out usually means bouncing between several different apps, search sites, and personal notes.",
+    solution:
+      "TeleShow brings discovery and tracking together under one roof. Viewers can search movies and shows, see where each title streams, rents, or sells, and narrow results to only the services they subscribe to. As users follow titles, TeleShow learns the genres, themes, and studios they enjoy to suggest new picks—excluding anything they have already saved—while letting them organize custom watchlists, check off episodes season by season, and view a calendar of upcoming releases.",
     users: [
       "A guest who browses, searches and sees where to stream a title without an account",
       "A viewer who wants to know which streaming service carries a movie or show",
